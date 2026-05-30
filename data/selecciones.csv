@@ -1,0 +1,49 @@
+grupo,seleccion,fuerza,ataque,defensa
+A,Mexico,76,74,72
+A,Sudafrica,69,68,66
+A,Corea del Sur,78,76,74
+A,Chequia,77,75,74
+B,Canada,74,73,70
+B,Bosnia,72,71,69
+B,Qatar,68,67,65
+B,Suiza,80,77,78
+C,Brasil,90,88,84
+C,Marruecos,81,78,79
+C,Haiti,61,60,58
+C,Escocia,76,74,73
+D,EEUU,78,77,74
+D,Paraguay,75,72,73
+D,Australia,75,72,74
+D,Turquia,77,76,72
+E,Alemania,86,84,81
+E,Curazao,60,59,57
+E,Costa de Marfil,76,75,72
+E,Ecuador,78,75,76
+F,Paises Bajos,87,84,83
+F,Japon,79,77,76
+F,Suecia,78,76,75
+F,Tunez,72,70,70
+G,Belgica,84,82,79
+G,Egipto,77,76,72
+G,Iran,74,72,72
+G,Nueva Zelanda,59,58,56
+H,Espana,89,86,85
+H,Cabo Verde,68,67,65
+H,Arabia Saudita,70,69,67
+H,Uruguay,84,81,80
+I,Francia,92,89,86
+I,Senegal,79,76,76
+I,Irak,67,66,64
+I,Noruega,79,80,73
+J,Argentina,91,87,85
+J,Argelia,75,74,71
+J,Austria,79,77,76
+J,Jordania,65,64,62
+K,Portugal,87,85,81
+K,RD Congo,70,69,67
+K,Uzbekistan,68,67,65
+K,Colombia,82,80,78
+L,Inglaterra,88,85,84
+L,Croacia,82,79,80
+L,Ghana,74,73,70
+L,Panama,68,67,64
